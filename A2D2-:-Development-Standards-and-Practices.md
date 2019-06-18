@@ -9,3 +9,7 @@ Android Open Source Project naming conventions (for java): https://source.androi
 >Other fields start with a lower case letter.
 >
 >Public static final fields (constants) are ALL_CAPS_WITH_UNDERSCORES.
+
+Recommendations
+
+ - Use guard statements: https://medium.com/@scadge/if-statements-design-guard-clauses-might-be-all-you-need-67219a1a981a
