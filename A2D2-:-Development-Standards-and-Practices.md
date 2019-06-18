@@ -12,4 +12,4 @@ Android Open Source Project naming conventions (for java): https://source.androi
 
 Recommendations
 
- - Use guard statements: https://medium.com/@scadge/if-statements-design-guard-clauses-might-be-all-you-need-67219a1a981a
+Guard statements: https://medium.com/@scadge/if-statements-design-guard-clauses-might-be-all-you-need-67219a1a981a
