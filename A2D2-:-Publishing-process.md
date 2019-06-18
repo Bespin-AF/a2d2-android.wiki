@@ -13,3 +13,8 @@ Testing with Doze and Standby: https://developer.android.com/training/monitoring
 *Applications are not allowed to be submitted if their package name starts with `com.example`
 
 Versioning information can be found in the apps build.gradle
+
+Key Notes for Development in regards to Publishing:
+>An MVP needs to be uploaded to the Google Play Console as soon as viably possible. This allows for the design team and developers to adhere to the requirements needed to publish the project on the App Store while still continuing development.
+>Requirements range from Logs being removed from all files in the application to proper naming conventions of manifest files and imports. If the team can adhere to these requirements along the path of development, it will create a faster, more efficient and streamlined process for development and release. The design team will also be able to see the exact parameters for graphics, banners, and icons they need to create; aiding in the process of their creation.
+>Developers should take note of the Google Play Console requirements on the left side of the page upon creating a project to publish. In order to publish an app to even the Alpha (Closed Testing Track) stage, certain requirements/questions must be answered or met. In the example of an Alpha release: Content Rating, Pricing Model, and Country Availability must all be filled out and answered.
