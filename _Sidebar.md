@@ -1,3 +1,3 @@
-- [Home](/Bespin-AF/a2d2-android/wiki/A2D2)
+- [Home](/Bespin-AF/a2d2-android/wiki)
 - [Publishing Process](/Bespin-AF/a2d2-android/wiki/A2D2-:-Publishing-process)
 - [Development Standards and guidlines](/Bespin-AF/a2d2-android/wiki/A2D2-:-Development-Standards-and-Practices)
