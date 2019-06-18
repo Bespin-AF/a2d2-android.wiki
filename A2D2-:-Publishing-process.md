@@ -10,7 +10,7 @@ Implementing Strict Mode: https://developer.android.com/reference/android/os/Str
 Testing with Doze and Standby: https://developer.android.com/training/monitoring-device-state/doze-standby.html#testing_doze_and_app_standby
 >Doze reduces battery consumption by deferring background CPU and network activity for apps when the device is unused for long periods of time. App Standby defers background network activity for apps with which the user has not recently interacted.
 
-*Applications are not allowed to be submitted if their package name starts with `com.example`
+*Applications are not allowed to be submitted if their package name starts with `com.example`, as google play console will not accept them
 
 Versioning information can be found in the apps build.gradle
 
