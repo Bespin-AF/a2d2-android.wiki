@@ -1,1 +1,1 @@
-Contact us: bespin.af@gmail.com nerd
+Contact us: bespin.af@gmail.com
