@@ -1,0 +1,1 @@
+The A2D2 (Airman Against Drunk Driving) mobile application enables DoD personnel, civilians, and dependents to request a ride home from A2D2 volunteers at no cost to them.
