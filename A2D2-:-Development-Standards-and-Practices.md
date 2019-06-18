@@ -3,6 +3,8 @@
 - [Standards](#Standards)
 - [Recommendations](#Recommendations)
 
+***
+
 ### Standards
 
 Resource naming conventions: https://jeroenmols.com/blog/2016/03/07/resourcenaming/
