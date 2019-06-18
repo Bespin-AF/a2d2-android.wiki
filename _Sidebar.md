@@ -1,1 +1,2 @@
-Bacon ipsum dolor amet jerky turducken leberkas fatback, sausage frankfurter boudin prosciutto chicken pork porchetta rump shoulder ball tip corned beef. Ham hock tongue meatloaf kielbasa filet mignon jerky sirloin, alcatra pork belly kevin andouille tenderloin meatball swine. Chicken beef landjaeger, strip steak bresaola leberkas pancetta pastrami bacon. Ball tip sirloin salami chicken. Capicola shank picanha short ribs t-bone. Meatloaf capicola leberkas fatback, t-bone cupim shankle. Beef ribs leberkas capicola, venison burgdoggen ground round ribeye biltong shoulder drumstick pastrami kevin rump.
+[Home](/Bespin-AF/a2d2-android/wiki/A2D2-:-Home)
+[Publishing Process](/Bespin-AF/a2d2-android/wiki/)
